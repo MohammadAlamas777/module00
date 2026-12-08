@@ -1,44 +1,31 @@
-1. NOTICE PERIOD IN THE LEASE
-Three (3) months (Article 6.1 of the lease). Notice must be given by recorded
-delivery with acknowledgement of receipt, by bailiff's notice, or by hand
-against a signed receipt.
+## 1. NOTICE PERIOD IN THE LEASE
+- 3 months (Art. 6.1), given by recorded delivery with acknowledgement of receipt, by bailiff's notice, or by hand against a signed receipt. This matches Housing Code Art. L-212 and L-214.
 
-2. REDUCED NOTICE PERIOD
-- Possible: yes
-- Reason(s):
-  a) The flat is in Light City (Ursa Minor Beta), which is on the list of
-     high-demand rental areas in the appendix to the Housing Code.
-  b) Second possible reason: the tenant is relocated by their employer
-     (Lumio is moving its headquarters to Magrathea). This is arguable
-     because the tenant chose to follow, so it should only be a back-up
-     reason.
-- Article(s) of the Housing Code:
-  Article L-213, 1°: "the home is located in a high-demand rental area, as
-  listed in the appendix to this title"
-  Article L-213, 2°: "the tenant ... is relocated by their employer"
-  Reduced notice: one month. The reason must be stated in the letter, with
-  proof sent at the same time, otherwise three months apply (L-213, last
-  paragraph).
+## 2. REDUCED NOTICE PERIOD
+- **Possible:** yes, if the move counts as being relocated by your employer. That is not certain, because you chose to follow.
+- **Reason(s):** your employer is moving its headquarters to another planet, and you are relocating with it.
+  - Under L-213 2°, the notice drops to one month.
+  - Your letter must state this reason and enclose proof, for example a letter from the company confirming the relocation. Without the proof, the 3-month period applies.
+  - L-213 1° (high-demand area) can't be checked: the lease address is blank, so I can't tell whether your home is on the list (Light City, Port Brasta, Han Wavel, administrative capital of the Vogsphere).
+- **Article(s) of the Housing Code:** L-212, L-213 (2°), L-214.
 
-3. EARLIEST DEPARTURE
-- Letter sent: today (7 December 7419)
-- Estimated receipt by the landlord: in 3 days (assumption for recorded
-  delivery), so 10 December 7419
-- Earliest possible departure: in 34 days, on 10 January 7420 (one month
-  after receipt, because the notice period starts on the day the landlord
-  RECEIVES the letter, Article L-214)
-- Compatible with the move in 5 weeks: yes
-- Explanation: 5 weeks is 35 days, so departure on day 34 leaves a margin
-  of only one day. A delay in delivery of more than one day would make the
-  notice end after the move. Hand delivery against a signed receipt would
-  start the notice today and end it on 7 January 7420 (31 days). Under
-  Article L-215 the tenant only owes rent and charges until the end of the
-  notice period.
+## 3. EARLIEST DEPARTURE
+- **Letter sent:** today (8 Dec 2026)
+- **Estimated receipt by the landlord:** in 0 days if hand-delivered against a signed receipt, or about 3 days by recorded delivery (my estimate, as postal times vary).
+- **Earliest possible departure:** about 8 January 2027 if hand-delivered, or about 11 January 2027 if sent by recorded delivery. The notice period starts when the landlord receives the letter (L-214), not when you send it.
+- **Compatible with the move in 5 weeks (about 12 January 2027):** yes, with a margin of 1 to 4 days.
+- **Explanation:**
+  - It only works if the one-month period is accepted. With the full 3 months, you couldn't leave before early March 2027 and would owe rent until then (L-215), unless a new tenant moves in earlier with the landlord's agreement.
+  - Hand delivery is safer because it gives you the most margin.
+  - Ask Marek for the relocation letter now. It is your proof, and it fits with the email I drafted earlier.
 
-4. FORBIDDEN CLAUSES
+## 4. FORBIDDEN CLAUSES
+
 | Lease clause (article) | What it says | Housing Code article that forbids it |
-|------------------------|--------------|--------------------------------------|
+|---|---|---|
 | Art. 4.1 | Rent payable exclusively by direct debit | L-220 a) |
-| Art. 4.2 | Penalty of 10% of the rent per week of late payment | L-220 b) |
-| Art. 7.3 | Home must be insured exclusively with Vogon Insurance | L-220 d) |
-| Art. 7.5 | Any pet whatsoever is forbidden | L-220 c) (only dangerous species can be forbidden) |
+| Art. 4.2 | Penalty of 10% of rent per week of delay | L-220 b) |
+| Art. 7.3 | Insurance only with Vogon Insurance | L-220 d) |
+| Art. 7.5 | All pets strictly forbidden | L-220 c), except dangerous species such as the Ravenous Bugblatter Beast of Traal |
+
+These clauses are deemed unwritten (L-220), so the rest of the contract still applies. I found no clause on the inventory costs. The quarterly VG-27b form is not covered by L-220, so it isn't forbidden under this extract.
