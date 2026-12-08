@@ -1,26 +1,111 @@
 MESSAGE 1
 - Tool used: Claude
 - Original prompt: "write me an email for my boss"
-- Result: A draft email to Marek about the AUBE launch being off track, with a placeholder for the actual issues and a request for 30 minutes. It guessed the topic, and the move question you actually cared about wasn't covered.
-- Improved prompt: "Write a short email in English to my manager Marek. I'm a project manager at Lumio (40-person company, lamps and light fittings). Lumio is moving its headquarters to the planet Magrathea in 5 weeks. I want to ask him: 1) the exact date and time of the move 2) what each person in the team has to prepare (boxes, paperwork, equipment) 3) what the company covers (transport, temporary housing, travel). Please be professional but direct, no fluff. Keep it under 150 words."
-- Result: A direct email of about 90 words with a clear subject line, the three questions as a numbered list, and a request to discuss this week or reply by email. No placeholders needed.
-- What made the difference: The improved prompt named the topic, the recipient, the three exact questions, the tone and a word limit. The original made Claude guess the subject, so the draft was generic and half-empty.
+- Result: 
+Hi Marek,
+
+The Bazar Betelgeuse launch (35 shops, due in 6 weeks) is not on track.
+
+It also overlaps with the HQ move: I relocate in 5 weeks, a week before the launch date.
+
+I'd like 30 minutes this week to agree on:
+1. What we can realistically deliver by the launch date
+2. How we cover the launch during and after my move
+
+I can bring a short plan with options. What time works for you?
+
+Thanks
+
+- Improved prompt: Write a short email in English to my manager Marek. I'm a project manager at the company (40-person company, lamps and light fittings). the company is moving its headquarters to different planet in 5 weeks. I want to ask him:
+1) the exact date and time of the move 
+2) what each person in the team has to prepare (boxes, paperwork, equipment)
+3) what the company covers (transport, temporary housing, travel). Please be professional but direct, no fluff. Keep it under 150 words.
+- Result:
+Hi Marek,
+
+With the move to the new planet in 5 weeks, I need a few details to plan properly:
+
+1. The exact date and time of the move.
+2. What each team member has to prepare (boxes, paperwork, equipment).
+3. What the company covers (transport, temporary housing, travel).
+
+I'm also managing the Bazar Betelgeuse launch, so the answers will help me schedule around the move.
+
+Could you send these as soon as possible, or let me know a good time to discuss?
+
+Thanks,
+Project manager
+
+- What made the difference: The improved prompt named the topic, the three exact questions, the tone and a word limit. The original made Claude guess the subject, so the draft was generic and half-empty.
 
 
 MESSAGE 2
 - Tool used: Claude
 - Original prompt: "dinner idea"
-- Result: A three-course menu (tomato and mozzarella salad, baked lemon chicken with roast potatoes, baked apples) plus nut-safety tips. Good, but it assumed ingredients and time you didn't have, and it was too much cooking for a packing week.
-- Improved prompt: "I need a quick dinner recipe for 5 people (3 adults, a 9-year-old, a 6-year-old). I'm in the middle of packing for a move, so I have about 20 minutes max and very few ingredients on hand (pasta, rice, eggs, canned tomatoes, cheese, basic vegetables). It needs to be kid-friendly, no fancy techniques, and my friend Sam is coming for dinner and she is allergic to nuts. Give me one recipe with a short ingredient list and 3-4 steps."
-- Result: One recipe, 20-Minute Cheesy Tomato Pasta, for 5 servings. It has 8 ingredients, all from your pantry, 4 steps with timers, hidden vegetables for the kids and a nut-safety note for Sam.
-- What made the difference: The improved prompt gave the number and ages of the eaters, the time limit, the available ingredients, the constraints (kid-friendly, nut allergy, simple techniques) and the exact output format (one recipe, 3-4 steps). The original left all of that open, so the answer was a generic menu.
+- Result: Since the week is packed, go with a make-ahead dish for five (your four plus Sam):
+
+**Slow-baked chicken and vegetable tray bake**, with rice or couscous and a simple salad.
+
+- Marinate the chicken the night before, with lemon, garlic, olive oil, paprika and cumin.
+- Roast everything on one tray (potatoes, carrots, peppers) for about 45 minutes.
+- Mild enough for the 6 and 9 year olds, and good enough for a guest.
+- Dessert: store-bought ice cream with warm honey or fruit, no cooking.
+It takes about 15 minutes of prep and leaves you free to talk with Sam instead of standing at the stove. Want a vegetarian or a more "special occasion" option instead?
+
+
+
+- Improved prompt: I need a quick dinner recipe for 5 people (3 adults, a 9-year-old, a 6-year-old). I'm in the middle of packing for a move, so I have about 20 minutes max. It needs to be kid-friendly, no fancy techniques and Nut-Free. Give me one recipe with a short ingredient list and 3-4 steps."
+- Result: One-Pan Chicken Fajita Rice
+Quick, mild, kid-friendly dinner in one pan. Nut-free.
+
+INGREDIENTS
+• 600 grams chicken breast, cut into small strips
+• 2 bell peppers, sliced
+• 1 onion, sliced
+• 2 tablespoons olive oil
+• 2 teaspoons mild paprika
+• 1 teaspoon ground cumin
+• 1 teaspoon salt
+• 500 grams ready-cooked rice pouches (or leftover cooked rice)
+• 200 milliliters tomato sauce or passata
+
+STEPS
+1. Season the chicken: Toss the chicken strips with 2 teaspoons mild paprika, 1 teaspoon ground cumin and 1 teaspoon salt in a bowl.
+2. Cook chicken: Heat 2 tablespoons olive oil in a large pan over medium-high heat. Cook the chicken for 5 to 6 minutes until golden and cooked through. Remove to a plate.
+3. Cook vegetables: In the same pan, cook 2 bell peppers, sliced and 1 onion, sliced for 5 minutes until soft.
+4. Combine and serve: Add 500 grams ready-cooked rice pouches (or leftover cooked rice) and 200 milliliters tomato sauce or passata, return the chicken, and stir for 3 to 4 minutes until hot. Serve straight from the pan.
+
+NOTES
+Check the label on your spices and tomato sauce for nut traces. Serve with grated cheese or yogurt on top if the kids like it. For extra spice, add chili at the table for the adults.
+I used mild spices so the kids will eat it, and nothing in it contains nuts. Check the labels on the spices and tomato sauce for nut traces.
+
+- What made the difference: The improved prompt adds seven specific constraints (headcount, ages, 20-min cap, nut-free, no fancy techniques, packing context, exact output format) where the original had zero, turning an open-ended guess into a solvable specification.
+
 
 
 
 MESSAGE 3
 - Tool used: Claude
 - Original prompt: "explain pensions"
-- Result: A general, adult-level overview covering state, workplace and personal pensions, defined contribution vs defined benefit, compounding, employer match, tax treatment and portability. Accurate, but long, and not usable for the actual situation (a child's question about grandma).
-- Improved prompt: "My 9-year-old child just asked me 'why does grandma not work anymore?' I need to explain what a pension is in simple words a 9-year-old can understand. Use a short analogy (like a piggy bank or a jar of coins). Keep it to 3-4 sentences max. No jargon. The point is: grandma worked for many years, put money aside (with the help of her employer), and now she gets a regular payment so she doesn't have to work."
-- Result: "Grandma worked for many, many years, and the whole time she put a little bit of her money into a special jar, and her boss added some coins too. Now the jar is big enough that it gives her a bit of money every month, so she can rest and do things she enjoys. It's like a thank-you for all the years she worked. That money is called a pension."
-- What made the difference: The improved prompt gave the audience (a 9-year-old), the situation (grandma's question), the format (analogy, 3-4 sentences), the constraints (no jargon) and the key point to convey. The original left all of these open, so the answer defaulted to a broad explanation for an adult.
+- Result:A pension is money set aside during your working life to pay you income in retirement. There are three main kinds.
+
+**1. State pension.** The government pays it, funded by payroll taxes or social security contributions from current workers. The amount usually depends on how many years you contributed and how much you earned.
+
+**2. Defined benefit (DB).** Your employer promises a set income in retirement, usually based on your salary and years of service. The employer or pension fund carries the investment risk. These are becoming rarer.
+
+**3. Defined contribution (DC).** You and your employer pay into an individual pot, which is invested. Your income depends on how much went in and how the investments performed. You carry the investment risk. Most workplace and personal pensions today are this type.
+
+**Key ideas:**
+- **Contributions:** the money paid in, by you, your employer, or both.
+- **Tax treatment:** contributions are often tax-advantaged, but rules vary by country.
+- **Vesting:** how long you must stay with an employer before employer contributions are fully yours.
+- **Payout:** you may get a lump sum, regular income, or both.
+- **Portability:** many pensions can be transferred when you change jobs or move countries, but the rules differ widely.
+
+Starting early matters most. Compound growth means money invested for 30 years can grow far more than the same amount invested for 10.
+
+Pension rules differ a lot between countries, so I can go into one system, such as Jordan's, or explain how pensions work when you move abroad.
+
+- Improved prompt: My 9-year-old child just asked me 'why does grandma not work anymore?' I need to explain what a pension is in simple words a 9-year-old can understand. Use a short analogy (like a piggy bank or a jar of coins). Keep it to 3-4 sentences max. No jargon. The point is: grandma worked for many years, put money aside (with the help of her employer), and now she gets a regular payment so she doesn't have to work.
+- Result: Grandma worked for many years, and every month a little money went into a special jar, some from her and some from the company she worked for. Over the years the jar filled up. Now that she's older, she gets a bit of money from that jar every month, so she can rest and do things she enjoys without having to go to work. That jar is called a pension, and it's like a thank-you for all the years she worked.
+- What made the difference: It adds a specific audience (9-year-old), a concrete scenario (kid asked a question), a format cap (3–4 sentences, one analogy), a style ban (no jargon), and the exact point to land — turning an open-ended explainer into a 30-second bedtime answer.
